@@ -119,6 +119,32 @@ header.top .meta b{display:block;color:var(--ink);font-weight:600}
 .shot{margin:0}
 .shot img{width:100%;height:auto;object-fit:contain;border-radius:14px;display:block;background:#1a1e24}
 .shot figcaption{margin-top:8px;font-size:13px;color:var(--ink2)}
+.now{margin:0 0 22px}
+.now-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 4px 10px}
+.now-head h2{font-family:var(--serif);font-size:22px;letter-spacing:-.03em;margin:0;font-weight:600}
+.now-head span{font-size:13px;color:var(--mute)}
+.now-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.pcard>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 14px;grid-template-areas:"lab chev" "val val" "sub sub";gap:2px 8px;padding:12px 14px;min-height:44px;border-radius:14px}
+.pcard>summary::-webkit-details-marker,.pcard>summary::marker{display:none;content:""}
+.pcard>summary:hover{background:#eef3f8}
+.pcard[open]>summary{border-radius:14px 14px 0 0;border-bottom:1px solid var(--line)}
+.pcard .lab{grid-area:lab;font-size:12px;color:var(--mute)}
+.pcard .val{grid-area:val;font-family:var(--serif);font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.pcard .val.ask{color:var(--accent)}
+.pcard .sub{grid-area:sub;font-size:13px;color:var(--ink2);line-height:1.35}
+.pcard .chev{grid-area:chev;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .2s cubic-bezier(0.16,1,0.3,1);justify-self:end;align-self:center}
+.pcard[open] .chev{transform:rotate(45deg)}
+.pcard .pbody{padding:10px 14px 14px;font-size:13px;color:var(--ink2)}
+.pcard .pbody ul{margin:0;padding:0 0 0 1.1em}
+.pcard .pbody li{margin:0 0 6px;line-height:1.4}
+.pcard .pbody li:last-child{margin-bottom:0}
+.ask-chip{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:0 8px;font-size:12px;font-weight:600;line-height:20px;white-space:nowrap}
+.pcard .acc{list-style:none;padding:0}
+.pcard .acc li{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--line);padding:6px 0;margin:0}
+.pcard .acc li:first-child{border-top:0}
+@media (max-width:1100px){.now-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.now-grid{grid-template-columns:1fr}}
 @media (max-width:900px){
   .phones{grid-template-columns:minmax(0,300px);justify-content:center}
 }
@@ -192,7 +218,7 @@ footer.foot details{font-size:13px}
 }
 @media print{
   body{background:#fff}
-  details.more,.bar-acc{display:block;border:0;background:transparent}
+  details.more,.bar-acc,.pcard{display:block;border:0;background:transparent}
   details.more>summary{display:none}
   details.more .more-body,.bar-acc>.more-body{padding:0;display:block}
   .bar-chevron{display:none}
@@ -221,6 +247,61 @@ footer.foot details{font-size:13px}
     <div class="diag">
       <h2 id="idx-title">На компьютере витрина понятна, на телефоне слабее</h2>
       <p>Поиск и заявка с компьютера работают. На телефоне меню и кнопка заявки обрезаны, основа сайта устарела.</p>
+    </div>
+  </section>
+
+  <section class="now" aria-labelledby="now-title">
+    <div class="now-head"><h2 id="now-title">Сайт сейчас</h2><span>Снимок на 2 декабря 2026, 15:08 (МСК)</span></div>
+    <div class="now-grid">
+      <details class="pcard"><summary><span class="lab">Страницы</span><span class="val">68</span><span class="sub">открываются без ошибок</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>Каталог: 6 разделов и 50 карточек товаров (36 разных названий, часть повторяется в сериях).</li>
+          <li>О компании: 5. Информация, дилеры, контакты, политика: 6. Главная: 1. Новостей нет.</li>
+          <li>Одна битая ссылка: адрес почты без mailto: ведёт на 404.</li>
+          <li>Как считали: обход внутренних ссылок, только чтение, без форм и параметров. Карты сайта нет, поэтому число минимальное. Число страниц в поиске снаружи получить не удалось.</li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">Движок</span><span class="val">1С-Битрикс</span><span class="sub">PHP 5.6.40, шаблон avtika</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>Редакция и версия Битрикса снаружи не видны: <span class="ask-chip">уточним</span></li>
+          <li>Сервер LiteSpeed. Поддержка PHP 5.6 закончилась 31.12.2018.</li>
+          <li>Файлы сайта на сервере датированы 25.05.2023.</li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">Хостинг</span><span class="val">IHC / EuroByte</span><span class="sub">Россия, похоже на общий хостинг</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>IP 91.218.228.13, сеть IHC-NET, AS210079, DNS ns1 и ns2.ihc.ru.</li>
+          <li>На этом IP в открытой базе числятся сотни других сайтов. Это признак общего хостинга, а не отдельного сервера.</li>
+          <li>Тариф и срок оплаты снаружи не видны: <span class="ask-chip">уточним</span></li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">Домен</span><span class="val">21 год</span><span class="sub">оплачен до 18.08.2027</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>td-sintez.ru создан 17.08.2005, регистратор Timeweb.</li>
+          <li>Оплачен до 18 августа 2027, 00:00 (МСК).</li>
+          <li>Владелец в публичном WHOIS не указан, статус UNVERIFIED: данные владельца регистратор не подтвердил.</li>
+          <li>На кого оформлен и кто платит: <span class="ask-chip">уточним</span></li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">SSL-сертификат</span><span class="val">Let’s Encrypt</span><span class="sub">действует до 31.01.2027</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>До 31 января 2027, 03:33 (МСК): осталось 60 дней.</li>
+          <li>HTTPS работает, заголовка HSTS нет.</li>
+          <li>Продлевается автоматически или вручную: <span class="ask-chip">уточним</span></li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">Разработчик</span><span class="val">CADesign</span><span class="sub">подпись в подвале сайта</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul>
+          <li>В подвале ссылка «Создание сайта» на cadesign.ru (Иваново). В архиве web.archive.org она есть с 2014 года.</li>
+          <li>По архиву шаблон сменился между 2016 (synthesis) и 2022 (avtika). Название avtika и собственные компоненты похожи на шаблон, сделанный под проект.</li>
+          <li>Подпись не говорит, кто ведёт сайт сегодня: <span class="ask-chip">уточним</span></li>
+        </ul></div></details>
+      <details class="pcard"><summary><span class="lab">Доступы</span><span class="val ask">Уточним</span><span class="sub">снаружи не видно, кто управляет</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="pbody"><ul class="acc">
+          <li>Регистратор домена (Timeweb) <span class="ask-chip">уточним</span></li>
+          <li>Хостинг (IHC) <span class="ask-chip">уточним</span></li>
+          <li>Админка Битрикса <span class="ask-chip">уточним</span></li>
+          <li>Яндекс Метрика 53349820 <span class="ask-chip">уточним</span></li>
+          <li>Чат Jivo <span class="ask-chip">уточним</span></li>
+          <li>Почта домена (Mail.ru) <span class="ask-chip">уточним</span></li>
+          <li>Сертификат (Let’s Encrypt) <span class="ask-chip">уточним</span></li>
+          <li>Google Карты (API) <span class="ask-chip">уточним</span></li>
+        </ul></div></details>
     </div>
   </section>
 
@@ -345,7 +426,7 @@ footer.foot details{font-size:13px}
   </footer>
 </div>
 <script>
-document.querySelectorAll("details.bar-acc").forEach(function (d) {
+document.querySelectorAll("details.bar-acc, details.pcard").forEach(function (d) {
   var s = d.querySelector("summary");
   if (!s) return;
   var sync = function () { s.setAttribute("aria-expanded", d.open ? "true" : "false"); };
