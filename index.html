@@ -133,11 +133,23 @@ details summary:hover{color:var(--ink)}
 .gaps h2{font-family:var(--serif);font-size:22px;letter-spacing:-.03em;margin:0 0 10px;font-weight:600}
 footer.foot{margin-top:24px;font-size:13px;color:var(--mute)}
 footer.foot details{font-size:13px}
+
+.bar-impact{grid-column:1/-1;font-size:13px;color:var(--ink2);line-height:1.4;padding:0 0 8px}
+.for-you{display:block;margin-top:4px;font-size:13px;color:var(--mute);line-height:1.4;font-weight:400}
+.for-you-l{color:var(--mute);font-weight:600}
+.meaning .for-you-l{display:inline}
+.risks{list-style:none;margin:0;padding:0}
+.risks>li{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.risks>li:first-child{border-top:0;padding-top:0}
+.risks .n{width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:13px;margin-top:2px}
+.risks .happen{margin:0 0 4px;font-size:15px;font-weight:600;color:var(--ink)}
+.risks .threat{margin:0;font-size:14px;color:var(--ink2);line-height:1.45}
+.risks .threat::before{content:"→ ";color:var(--accent);font-weight:600}
 @media (max-width:900px){
   .hero,.grid-2,.shots,.split,header.top{grid-template-columns:1fr}
   header.top .meta{text-align:left}
   .bar-row{grid-template-columns:1fr auto;gap:6px 12px}
-  .bar-track{grid-column:1/-1}
+  .bar-track,.bar-impact{grid-column:1/-1}
 }
 @media (max-width:640px){
   .wrap{padding:20px 16px 56px}
@@ -182,32 +194,32 @@ footer.foot details{font-size:13px}
   </section>
 
   <div class="bars" aria-label="Оценки по направлениям">
-    <a class="bar-row" href="#tech"><span class="bar-name">Техническая основа и безопасность</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span></a>
-<a class="bar-row" href="#speed"><span class="bar-name">Скорость</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span></a>
-<a class="bar-row" href="#mobile"><span class="bar-name">Мобильная версия</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:25%"></span></span><span class="bar-val">2/8<small> · 25</small></span></a>
+    <a class="bar-row" href="#tech"><span class="bar-name">Техническая основа и безопасность</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Есть риск, что витрина перестанет открываться или ею воспользуются чужие люди.</span></a>
+<a class="bar-row" href="#speed"><span class="bar-name">Скорость</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Часть посетителей может закрыть страницу, так и не увидев продукцию и форму заявки.</span></a>
+<a class="bar-row" href="#mobile"><span class="bar-name">Мобильная версия</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:25%"></span></span><span class="bar-val">2/8<small> · 25</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Человек с телефона может не увидеть кнопку заявки и уйти, ничего не отправив.</span></a>
 <a class="bar-row" href="#ux"><span class="bar-name">Удобство и навигация</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-ok" style="--v:75%"></span></span><span class="bar-val">6/8<small> · 75</small></span></a>
-<a class="bar-row" href="#leads"><span class="bar-name">Заявки и конверсия</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span></a>
-<a class="bar-row" href="#analytics"><span class="bar-name">Аналитика</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:33%"></span></span><span class="bar-val">2/6<small> · 33</small></span></a>
-<a class="bar-row" href="#pdn"><span class="bar-name">Персональные данные</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span></a>
-<a class="bar-row" href="#seo"><span class="bar-name">Поисковая видимость</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:38%"></span></span><span class="bar-val">3/8<small> · 38</small></span></a>
+<a class="bar-row" href="#leads"><span class="bar-name">Заявки и конверсия</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> С телефона заявку можно не найти, а по цифрам нельзя понять, сколько обращений реально дошло.</span></a>
+<a class="bar-row" href="#analytics"><span class="bar-name">Аналитика</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:33%"></span></span><span class="bar-val">2/6<small> · 33</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Рекламу приходится настраивать вслепую: клик и дошедшая заявка считаются одинаково.</span></a>
+<a class="bar-row" href="#pdn"><span class="bar-name">Персональные данные</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-mid" style="--v:50%"></span></span><span class="bar-val">4/8<small> · 50</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Есть риск претензий по закону о персональных данных и административного штрафа.</span></a>
+<a class="bar-row" href="#seo"><span class="bar-name">Поисковая видимость</span><span class="bar-track" aria-hidden="true"><span class="bar-fill tone-low" style="--v:38%"></span></span><span class="bar-val">3/8<small> · 38</small></span><span class="bar-impact"><span class="for-you-l">Для вас:</span> Сайт может хуже находиться в Яндексе, а в выдаче выглядеть беднее, чем мог бы.</span></a>
   </div>
   <p class="lh">Lighthouse, главная, 1 декабря 2026: компьютер: Performance <b>77</b>, Accessibility <b>50</b>, Best Practices <b>54</b>, SEO <b>82</b>; телефон: <b>67</b>, <b>50</b>, <b>50</b>, <b>82</b>.</p>
 
   <div class="grid-2">
     <section class="panel">
-      <h2>Главные точки внимания</h2>
-      <ol class="points">
-        <li><span class="n">1</span><div><h3>Телефонная версия по сути не собрана</h3><p>На экране 390 пикселей страница ведёт себя как широкая, 940. Меню и слайд обрезаются, телефон и «Перезвоните мне» с первого экрана не видны. Часть людей с телефона может уйти, не дойдя до заявки.</p></div></li>
-        <li><span class="n">2</span><div><h3>Устаревший PHP и открытый кабинет</h3><p>Сайт на PHP 5.6.40, поддержка этой версии закончилась 31 декабря 2018. Вход /bitrix/admin/ открывается из интернета. Это главный технический риск для работы витрины.</p></div></li>
-        <li><span class="n">3</span><div><h3>Заявки считаются по клику, а не по отправке</h3><p>Метрика стоит, но цели zvonok и tovar срабатывают в момент нажатия. У формы «напишите нам» цели нет. По таким цифрам нельзя судить об отдаче сайта и рекламы.</p></div></li>
-        <li><span class="n">4</span><div><h3>Согласие на данные собрано слабо</h3><p>Галочка уже стоит, баннера про cookie нет, в политике нет оператора, даты и списка сервисов, которые сайт реально загружает. Это не вердикт юриста, но риск претензий по 152-ФЗ есть.</p></div></li>
-        <li><span class="n">5</span><div><h3>Главная тяжёлая, поиск видит сайт не полностью</h3><p>Страница весит около 2,2 МБ и загружается примерно за 7 секунд. Нет описания страниц, карты сайта, robots.txt и подписей к картинкам, на главной нет H1.</p></div></li>
+      <h2>Главные риски для бизнеса</h2>
+      <ol class="risks">
+        <li><span class="n">1</span><div><p class="happen">На телефоне обрезаны меню, заголовок и кнопка заявки</p><p class="threat">Посетитель с телефона может уйти, так и не оставив заявку.</p></div></li>
+        <li><span class="n">2</span><div><p class="happen">Сайт работает на устаревшем PHP, кабинет управления открыт из интернета</p><p class="threat">Есть риск, что витрину взломают или она внезапно перестанет открываться, и заявки перестанут приходить.</p></div></li>
+        <li><span class="n">3</span><div><p class="happen">Счётчик считает нажатие на кнопку, а не дошедшую заявку</p><p class="threat">Рекламу и работу сайта приходится настраивать вслепую: по цифрам нельзя понять, сколько обращений реально дошло.</p></div></li>
+        <li><span class="n">4</span><div><p class="happen">В формах галочка согласия уже стоит, политика неполная</p><p class="threat">Есть риск претензий и административного штрафа по закону о персональных данных (152-ФЗ). Это не юридическое заключение.</p></div></li>
+        <li><span class="n">5</span><div><p class="happen">Главная грузится около 7 секунд, нет описания страниц и карты сайта</p><p class="threat">Часть людей может не дождаться страницы, а в Яндексе сайт может находиться хуже и выглядеть беднее.</p></div></li>
       </ol>
     </section>
     <section class="panel">
       <h2>Влияние и срочность</h2>
       <p style="margin:0 0 8px;font-size:14px;color:var(--ink2)">Пять точек на поле: чем выше, тем сильнее влияние на заявки, доверие и устойчивость сайта; чем правее, тем меньше можно откладывать.</p>
-      <div class="matrix" role="img" aria-label="Карта влияния и срочности: точки 1-5 совпадают со списком главных точек внимания">
+      <div class="matrix" role="img" aria-label="Карта влияния и срочности: точки 1-5 совпадают со списком главных рисков">
         <span class="axis-y">влияние сильнее</span>
         <span class="axis-x"><span>можно подождать</span><span>срочнее</span></span>
         <div class="plot">
@@ -218,7 +230,7 @@ footer.foot details{font-size:13px}
           <div class="dot" style="left:44%;bottom:40%">5</div>
         </div>
       </div>
-      <p class="matrix-hint">Номера совпадают со списком главных точек внимания.</p>
+      <p class="matrix-hint">Номера совпадают со списком главных рисков.</p>
     </section>
   </div>
 
@@ -267,7 +279,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-mid"><strong>50</strong> <span>4 из 8</span></p>
       </header>
       <p class="verdict">Сайт стоит на российской площадке, домен и сертификат в порядке, но движок работает на PHP 5.6.40, поддержка которого закончилась 31 декабря 2018, а кабинет управления открывается из интернета.</p>
-      <p class="meaning">Пока основа не обновлена, выше риск, что сайт внезапно перестанет открываться или им воспользуются злоумышленники. Для заказчика это простой витрины и заявок.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Пока основа такая, есть риск, что сайт внезапно перестанет открываться или им воспользуются злоумышленники. Тогда витрина встанет, и заявки перестанут приходить.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -275,7 +287,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>PHP 5.6.40, официальная поддержка закончилась восемь лет назад.</li><li>Страница входа /bitrix/admin/ открывается из интернета, заголовок «Авторизация - ТД Синтез».</li><li>Нет заголовка HSTS и заголовков безопасности CSP, X-Frame-Options и других; версии PHP и Битрикс светятся в ответе сервера.</li><li>Политика DMARC в режиме наблюдения (p=none): поддельные письма от имени домена жёстко не отклоняются.</li></ul>
+          <ul><li>PHP 5.6.40, официальная поддержка закончилась восемь лет назад.<span class="for-you">Эту версию уже давно не закрывают от известных уязвимостей, выше риск взлома и внезапной остановки сайта.</span></li><li>Страница входа /bitrix/admin/ открывается из интернета, заголовок «Авторизация - ТД Синтез».<span class="for-you">Посторонний может попытаться войти в управление сайтом прямо из интернета.</span></li><li>Нет заголовка HSTS и заголовков безопасности CSP, X-Frame-Options и других; версии PHP и Битрикс светятся в ответе сервера.<span class="for-you">Первый заход ещё может идти без шифрования, на этом шаге страницу могут подменить.</span></li><li>Политика DMARC в режиме наблюдения (p=none): поддельные письма от имени домена жёстко не отклоняются.<span class="for-you">От имени вашей компании проще рассылать поддельные письма, и они не будут жёстко отклоняться.</span></li></ul>
         </div>
       </div>
       <details>
@@ -289,7 +301,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-mid"><strong>50</strong> <span>4 из 8</span></p>
       </header>
       <p class="verdict">Сервер отвечает быстро, но главная тяжёлая: около 2,2 МБ, в браузере полностью загружается примерно за 7 секунд. Lighthouse на компьютере поставил 77 баллов, на телефоне 67.</p>
-      <p class="meaning">Человек может не дождаться страницы, особенно в мобильной сети. Часть визитов обрывается ещё до просмотра продукции и заявки.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Человек может не дождаться страницы, особенно в мобильной сети. Визит тогда обрывается ещё до просмотра продукции и заявки.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -297,7 +309,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Полная загрузка главной в Chromium около 7,3 с; на телефоне Time to Interactive по Lighthouse 6,5 с, Largest Contentful Paint 5,0 с.</li><li>Вес загрузки около 2,2 МБ, из них картинки около 1,66 МБ, самый тяжёлый файл около 376 КБ.</li><li>У jQuery, ядра Битрикс и script.js нет заголовков кеширования.</li></ul>
+          <ul><li>Полная загрузка главной в Chromium около 7,3 с; на телефоне Time to Interactive по Lighthouse 6,5 с, Largest Contentful Paint 5,0 с.<span class="for-you">Посетитель может закрыть сайт, так и не оставив заявку.</span></li><li>Вес загрузки около 2,2 МБ, из них картинки около 1,66 МБ, самый тяжёлый файл около 376 КБ.<span class="for-you">На слабом интернете, особенно с телефона, страница открывается ещё дольше.</span></li><li>У jQuery, ядра Битрикс и script.js нет заголовков кеширования.<span class="for-you">Повторный визит снова качает те же скрипты, страница не становится заметно быстрее.</span></li></ul>
         </div>
       </div>
       <details>
@@ -311,7 +323,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-low"><strong>25</strong> <span>2 из 8</span></p>
       </header>
       <p class="verdict">Отдельной вёрстки под телефон нет: страница считается как широкая, 940 пикселей, и на экране 390 пикселей появляется горизонтальная прокрутка 550 пикселей. Меню, заголовок слайда и блок с телефоном обрезаются.</p>
-      <p class="meaning">Человек с телефона видит обрезанный компьютерный макет и может не заметить «Перезвоните мне». Это прямой риск потерять заявку ещё на входе.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Человек с телефона видит обрезанный компьютерный макет и может не заметить «Перезвоните мне». Заявку в этом случае легко потерять ещё на входе.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -319,7 +331,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Нет мета-тега viewport.</li><li>На ширине 390 px горизонтальный сдвиг 550 px, ширина макета 940 px, на всех проверенных страницах.</li><li>Меню и слайд «Яндекс Маркет» обрезаются, телефон и «Перезвоните мне» на первом экране не видны (они уезжают вправо).</li><li>Медианная высота ссылок и кнопок 19 px, кнопка поиска 20×20 px.</li></ul>
+          <ul><li>Нет мета-тега viewport.<span class="for-you">Телефон не знает, как уместить страницу, и показывает обрезанный макет.</span></li><li>На ширине 390 px горизонтальный сдвиг 550 px, ширина макета 940 px, на всех проверенных страницах.<span class="for-you">Чтобы увидеть край страницы, её нужно двигать вбок, часть элементов просто не видно.</span></li><li>Меню и слайд «Яндекс Маркет» обрезаются, телефон и «Перезвоните мне» на первом экране не видны (они уезжают вправо).<span class="for-you">С первого экрана не видно, куда звонить и как оставить заявку.</span></li><li>Медианная высота ссылок и кнопок 19 px, кнопка поиска 20×20 px.<span class="for-you">По мелким кнопкам труднее попасть пальцем, поиск и ссылки можно промахнуть.</span></li></ul>
         </div>
       </div>
       <details>
@@ -333,7 +345,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-ok"><strong>75</strong> <span>6 из 8</span></p>
       </header>
       <p class="verdict">На компьютере ориентироваться несложно: пять понятных разделов, поиск в шапке реально находит товары, на внутренних страницах есть цепочка разделов. Мешают неоформленные телефоны, опечатки и почта на странице контактов без mailto.</p>
-      <p class="meaning">Оптовому покупателю с компьютера витрина понятна. Ошибки в мелочах подтачивают аккуратность, а телефон, который нельзя нажать, на ходу усложняет звонок.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Оптовому покупателю с компьютера витрина понятна. Слабые места в другом: с телефона номер нельзя нажать, а опечатки и битая почта в контактах могут снижать доверие.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -341,7 +353,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Номера в шапке, подвале и карточке контактов не оформлены как ссылки tel:.</li><li>На странице контактов почта в карточке задана как info.td-sintez@yandex.ru без mailto: и ведёт на 404. В подвале той же страницы ссылка уже правильная.</li><li>Опечатки в видимых текстах: «конциденциальности», в подвале «кофиденциальности», «напишете нам», «ГОСТ ГОСТ 18188-72», «Ваш номер телефон».</li></ul>
+          <ul><li>Номера в шапке, подвале и карточке контактов не оформлены как ссылки tel:.<span class="for-you">С телефона номер нужно набирать руками, часть людей может не дозвониться.</span></li><li>На странице контактов почта в карточке задана как info.td-sintez@yandex.ru без mailto: и ведёт на 404. В подвале той же страницы ссылка уже правильная.<span class="for-you">Человек нажимает на почту и попадает на ошибку, а не в письмо.</span></li><li>Опечатки в видимых текстах: «конциденциальности», в подвале «кофиденциальности», «напишете нам», «ГОСТ ГОСТ 18188-72», «Ваш номер телефон».<span class="for-you">Опечатки в формах и политике могут снижать доверие к компании.</span></li></ul>
         </div>
       </div>
       <details>
@@ -355,7 +367,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-mid"><strong>50</strong> <span>4 из 8</span></p>
       </header>
       <p class="verdict">На компьютере путь короткий: с главной до формы обратного звонка один клик, капча есть, формы стоят на ключевых страницах. На телефоне этот же призыв с первого экрана не виден, галочка согласия уже включена, а Метрика считает нажатие, а не дошедшую заявку.</p>
-      <p class="meaning">Заявки, скорее всего, приходят. Но по цифрам нельзя понять, сколько из нажатий реально дошло, а с телефона часть людей может не добраться до формы.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Заявки, скорее всего, приходят. Но с телефона форму можно не найти, а по цифрам нельзя понять, сколько обращений реально дошло.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -363,7 +375,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Галочка согласия уже стоит.</li><li>У полей имени и телефона нет постоянной подписи, только подсказка внутри поля (placeholder), плюс формулировка «Ваш номер телефон».</li><li>На первом экране телефона призыва заявки не видно.</li><li>Цели Метрики zvonok и tovar вызываются по клику, в том числе до успешной отправки; у формы «напишите нам» цели нет.</li><li>Куда уходит заявка после отправки, без доступа в кабинет не видно. Тестовые заявки не отправлялись.</li></ul>
+          <ul><li>Галочка согласия уже стоит.<span class="for-you">Согласие выглядит формальным, это один из поводов для претензий по персональным данным.</span></li><li>У полей имени и телефона нет постоянной подписи, только подсказка внутри поля (placeholder), плюс формулировка «Ваш номер телефон».<span class="for-you">Подсказка пропадает, когда человек начинает писать, легче ошибиться в имени или телефоне.</span></li><li>На первом экране телефона призыва заявки не видно.<span class="for-you">Часть людей с телефона может так и не найти, куда отправить заявку.</span></li><li>Цели Метрики zvonok и tovar вызываются по клику, в том числе до успешной отправки; у формы «напишите нам» цели нет.<span class="for-you">Цифры заявок могут быть завышены, по ним нельзя судить, работает ли реклама.</span></li><li>Куда уходит заявка после отправки, без доступа в кабинет не видно. Тестовые заявки не отправлялись.<span class="for-you">Без проверки нельзя быть уверенным, что все заявки доходят до менеджера.</span></li></ul>
         </div>
       </div>
       <details>
@@ -377,7 +389,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-low"><strong>33</strong> <span>2 из 6</span></p>
       </header>
       <p class="verdict">Яндекс Метрика установлена, вебвизор и карта кликов включены. Но цели завязаны на клик по кнопке, одна из форм не размечена, клики по телефону отдельно не считаются.</p>
-      <p class="meaning">Визиты видеть можно, а вот воронку заявок и отдачу рекламы по этим данным собирать нельзя: клик и дошедшая заявка это разные события.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Визиты видеть можно, а воронку заявок по этим данным собрать нельзя. Рекламу и оценку сайта приходится вести вслепую: клик и дошедшая заявка считаются как одно и то же.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -385,7 +397,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Цели zvonok и tovar вызываются в момент клика.</li><li>У формы «напишите нам» цели нет.</li><li>Клики по телефону и почте отдельно не размечены.</li><li>В мета-тегах нет подтверждения Яндекс Вебмастера.</li></ul>
+          <ul><li>Цели zvonok и tovar вызываются в момент клика.<span class="for-you">Система может принять за заявку простое нажатие, и отдача рекламы выглядит лучше, чем есть.</span></li><li>У формы «напишите нам» цели нет.<span class="for-you">Обращения через «напишите нам» в статистике заявок не видны.</span></li><li>Клики по телефону и почте отдельно не размечены.<span class="for-you">Не видно, сколько людей звонит или пишет на почту со страницы.</span></li><li>В мета-тегах нет подтверждения Яндекс Вебмастера.<span class="for-you">Сложнее следить, как сайт выглядит в поиске Яндекса, и вовремя замечать сбои.</span></li></ul>
         </div>
       </div>
       <details>
@@ -399,7 +411,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-mid"><strong>50</strong> <span>4 из 8</span></p>
       </header>
       <p class="verdict">Политика есть, 152-ФЗ в ней назван, в формах стоит галочка согласия, хостинг в России. При этом юрлицо и дата в политике не указаны, галочка уже включена, баннера про cookie нет, сторонние сервисы в документе не описаны.</p>
-      <p class="meaning">Это не юридическое заключение. По тому, что видно на сайте, согласие собрано слабо, а перечень данных и сервисов неполный. Есть риск претензий по 152-ФЗ.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Это не юридическое заключение. По тому, что видно на сайте, согласие собрано слабо, перечень данных и сервисов неполный. Есть риск претензий по 152-ФЗ и административного штрафа.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -407,7 +419,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>В политике фигурирует «Администрация сайта td-sintez.ru», без юрлица и даты. На странице контактов юрлицо и адрес при этом есть.</li><li>Галочка согласия уже стоит. П. 2.1 говорит, что пользование сайтом означает согласие; срок в п. 6.1 «без ограничения срока».</li><li>Баннера и текста про cookie нет, счётчики стартуют сразу.</li><li>В политике не описаны Метрика, Jivo, LiveInternet, шрифты, карты и видео Google, хотя они на сайте загружаются.</li></ul>
+          <ul><li>В политике фигурирует «Администрация сайта td-sintez.ru», без юрлица и даты. На странице контактов юрлицо и адрес при этом есть.<span class="for-you">По политике неясно, кто отвечает за данные, при проверке это выглядит как пробел.</span></li><li>Галочка согласия уже стоит. П. 2.1 говорит, что пользование сайтом означает согласие; срок в п. 6.1 «без ограничения срока».<span class="for-you">Согласие собрано слабо, есть риск, что его не засчитают.</span></li><li>Баннера и текста про cookie нет, счётчики стартуют сразу.<span class="for-you">Счётчики запускаются сразу, без уведомления, это отдельный повод для претензий.</span></li><li>В политике не описаны Метрика, Jivo, LiveInternet, шрифты, карты и видео Google, хотя они на сайте загружаются.<span class="for-you">В документе нет сервисов, которые сайт реально подключает, перечень неполный.</span></li></ul>
         </div>
       </div>
       <details>
@@ -421,7 +433,7 @@ footer.foot details{font-size:13px}
         <p class="dir-score tone-low"><strong>38</strong> <span>3 из 8</span></p>
       </header>
       <p class="verdict">У страниц есть title, на внутренних есть заголовок H1, Lighthouse SEO поставил 82 балла. При этом нет описания страницы, на главной нет H1, нет robots.txt и карты сайта, у картинок не заполнен alt.</p>
-      <p class="meaning">Поисковой системе труднее понять, о чём страница и какие у неё изображения. Часть сниппетов в выдаче будет беднее, чем могла бы, а карты сайта у робота нет.</p>
+      <p class="meaning"><span class="for-you-l">Что это значит для вас.</span> Поисковой системе труднее понять, о чём страница и какие у неё изображения. Сайт может хуже находиться в Яндексе, а в выдаче выглядеть беднее, чем мог бы.</p>
       <div class="split">
         <div>
           <h3>Что уже хорошо</h3>
@@ -429,7 +441,7 @@ footer.foot details{font-size:13px}
         </div>
         <div>
           <h3>Что мешает</h3>
-          <ul><li>Нет meta description ни на одной из проверенных страниц.</li><li>На главной нет H1.</li><li>robots.txt и sitemap.xml отвечают 404.</li><li>На главной у 28 из 28 картинок нет alt; Lighthouse это же фиксирует.</li><li>Адрес с www и без www оба отвечают 200, канонический адрес не выбран.</li><li>У тега html нет атрибута lang.</li></ul>
+          <ul><li>Нет meta description ни на одной из проверенных страниц.<span class="for-you">В выдаче Яндекса может не быть понятного текста о компании, ссылку проще пролистать.</span></li><li>На главной нет H1.<span class="for-you">Поиску труднее понять, о чём главная страница.</span></li><li>robots.txt и sitemap.xml отвечают 404.<span class="for-you">Роботу Яндекса труднее обойти все страницы каталога.</span></li><li>На главной у 28 из 28 картинок нет alt; Lighthouse это же фиксирует.<span class="for-you">Картинки почти не участвуют в поиске, а для человека с программой чтения они без подписи.</span></li><li>Адрес с www и без www оба отвечают 200, канонический адрес не выбран.<span class="for-you">Поиск может воспринимать два адреса как разные сайты и размывать видимость.</span></li><li>У тега html нет атрибута lang.<span class="for-you">Для поиска и программ чтения язык страницы не указан.</span></li></ul>
         </div>
       </div>
       <details>
