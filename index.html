@@ -275,6 +275,16 @@ footer.foot details{font-size:13px}
 .foot details.more{margin-top:8px}
 .gaps-list{margin:0;padding:0 0 0 1.15em;color:var(--ink2);font-size:14px}
 .gaps-list li{margin:0 0 6px}
+/* questions */
+.qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 6px}
+.qcard h3{margin:0 0 10px;font-family:var(--serif);font-size:18px;letter-spacing:-.02em;font-weight:600}
+.qs{list-style:none;margin:0;padding:0}
+.qs li{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.qs .n{width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:12.5px}
+.qs p{margin:0;font-size:14px;line-height:1.45;color:var(--ink2)}
+@media (max-width:1100px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.qgrid{grid-template-columns:1fr}}
 @media (max-width:900px){
   .rep-top{grid-template-columns:1fr;padding:24px 22px}
   .score{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}
@@ -490,6 +500,11 @@ footer.foot details{font-size:13px}
         </div>
       </section>
     </div>
+  </section>
+
+  <section class="sec" aria-labelledby="s4">
+    <div class="sec-h"><span class="no">4</span><h2 id="s4">Вопросы к встрече</h2></div>
+    <div class="qgrid"><div class="qcard"><h3>Сайт и доступы</h3><ol class="qs"><li value="1"><span class="n">1</span><p>На кого оформлены домен и хостинг и кто за них платит?</p></li><li value="2"><span class="n">2</span><p>Кто сейчас имеет доступ к сайту, хостингу и домену, в том числе бывшие подрядчики?</p></li><li value="3"><span class="n">3</span><p>Кто сделал сайт и кто с ним работает сейчас? Есть ли договор на поддержку?</p></li></ol></div><div class="qcard"><h3>Заявки и продажи</h3><ol class="qs"><li value="4"><span class="n">4</span><p>Сколько заявок в месяц приходит с сайта и сколько из них доходит до сделки?</p></li><li value="5"><span class="n">5</span><p>Кто ваши основные клиенты?</p></li><li value="6"><span class="n">6</span><p>Откуда берутся товары и цены?</p></li></ol></div><div class="qcard"><h3>Новый лендинг</h3><ol class="qs"><li value="7"><span class="n">7</span><p>Что должен делать новый лендинг и что вы называете «ценовым окном»?</p></li><li value="8"><span class="n">8</span><p>Есть ли сайт, который вам нравится как ориентир?</p></li></ol></div><div class="qcard"><h3>Сроки и решения</h3><ol class="qs"><li value="9"><span class="n">9</span><p>Кто принимает решение и к какой дате нужен запуск?</p></li><li value="10"><span class="n">10</span><p>Подавали ли вы уведомление в Роскомнадзор об обработке персональных данных?</p></li><li value="11"><span class="n">11</span><p>Какое юрлицо указывать оператором персональных данных: ООО ТД «Синтез» или ООО «Автика»?</p></li></ol></div></div>
   </section>
 
   <footer class="foot">
