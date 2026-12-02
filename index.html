@@ -245,11 +245,6 @@ footer.foot details{font-size:13px}
 @keyframes gfill{to{width:46%}}
 .score p{margin:0;font-size:13px;color:var(--mute);line-height:1.4}
 .score p b{display:block;color:var(--ink);font-size:14px;font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);background:var(--sheet)}
-.stats>div{padding:14px 36px;border-left:1px solid var(--line)}
-.stats>div:first-child{border-left:0}
-.stats b{display:block;font-family:var(--serif);font-size:28px;line-height:1.1;letter-spacing:-.03em;font-weight:600;font-variant-numeric:tabular-nums}
-.stats span{font-size:13px;color:var(--mute)}
 .visit{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:22px 34px;align-items:start;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
 .visit h3{font-family:var(--serif);font-size:20px;letter-spacing:-.025em;margin:0 0 12px;font-weight:600}
 .phones2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
@@ -288,11 +283,7 @@ footer.foot details{font-size:13px}
 @media (max-width:900px){
   .rep-top{grid-template-columns:1fr;padding:24px 22px}
   .score{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stats>div{padding:12px 22px}
-  .stats>div:nth-child(3){border-left:0}
-  .stats>div:nth-child(n+3){border-top:1px solid var(--line)}
-  .visit{grid-template-columns:1fr}
+          .visit{grid-template-columns:1fr}
   .sec-h .note{margin-left:0;width:100%}
   .matrix{height:300px}
   .grid-2>.panel:last-child{position:static}
@@ -306,8 +297,7 @@ footer.foot details{font-size:13px}
   .visit{padding:16px}
   .step{flex:0 0 auto}
 }
-@media print{.stats{grid-template-columns:repeat(4,1fr)}}
-</style>
+@media print{</style>
 </head>
 <body>
 <div class="wrap">
@@ -324,12 +314,6 @@ footer.foot details{font-size:13px}
         <div class="gauge" aria-hidden="true"><i></i></div>
         <p><b>Индекс состояния</b>среднее по восьми направлениям</p>
       </div>
-    </div>
-    <div class="stats">
-      <div><b>68</b><span>рабочих страниц</span></div>
-      <div><b>62</b><span>пункта проверки</span></div>
-      <div><b>29</b><span>выполнено</span></div>
-      <div><b>33</b><span>можно улучшить</span></div>
     </div>
   </header>
 
@@ -522,7 +506,7 @@ footer.foot details{font-size:13px}
       <summary>Как считался индекс</summary>
       <div class="more-body">
         <p>Цифры и формулировки взяты из проверок 1 и 2 декабря 2026: DNS и WHOIS, сертификат, заголовки сервера, код страниц, обход в Chromium на ширине 1440 и 390 пикселей, локальный Lighthouse 13.6. Кадры главной на телефоне сняты в эмуляции Pixel 7 (Chromium, isMobile). Сырьё: report.md и каталог ux/.</p>
-        <p>Восемь направлений, у каждого свой чек-лист из шести или восьми вопросов «да/нет». Балл направления: 100 × (число выполненных критериев / число критериев). Индекс состояния: среднее арифметическое восьми долей, затем округление до целого. Сейчас это 46 (точнее, 46,4 до округления). Это не доля 29 из 62: у направлений разное число критериев, а в индексе все восемь весят поровну. Критерии раскрываются в шкалах по направлениям. Баллы Lighthouse в индекс входят только как отдельные критерии в «Скорости» и «Поисковой видимости», сами по себе индексом не считаются.</p>
+        <p>Восемь направлений, у каждого свой чек-лист из шести или восьми вопросов «да/нет». Балл направления: 100 × (число выполненных критериев / число критериев). Индекс состояния: среднее арифметическое восьми долей, затем округление до целого. Сейчас это 46 (точнее, 46,4 до округления). В индексе все восемь направлений весят поровну, сколько бы критериев в каждом ни было. Критерии раскрываются в шкалах по направлениям. Баллы Lighthouse в индекс входят только как отдельные критерии в «Скорости» и «Поисковой видимости», сами по себе индексом не считаются.</p>
       </div>
     </details>
     <p>Заявки не отправлялись. Ключи в срез не включались.</p>
